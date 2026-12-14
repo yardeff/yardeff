@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" fill="none">
   <defs>
     <clipPath id="card-clip">
-      <rect width="800" height="320" rx="20" />
+      <rect width="800" height="220" rx="20" />
     </clipPath>
 
     <radialGradient id="hg1" cx="50%" cy="50%" r="50%">
@@ -29,7 +29,7 @@
   <style>
     .title {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
-      font-size: 68px;
+      font-size: 64px;
       font-weight: 700;
       letter-spacing: -2.5px;
       fill: #ffffff;
@@ -44,19 +44,19 @@
   </style>
 
   <g clip-path="url(#card-clip)">
-    <rect width="800" height="320" fill="#08080d" />
+    <rect width="800" height="220" fill="#08080d" />
 
     <!-- Ambient background -->
-    <ellipse cx="110" cy="275" rx="260" ry="190" fill="url(#hg1)" opacity="0.7" />
-    <ellipse cx="710" cy="60" rx="230" ry="180" fill="url(#hg2)" opacity="0.6" />
-    <ellipse cx="620" cy="295" rx="200" ry="155" fill="url(#hg3)" opacity="0.7" />
-    <ellipse cx="200" cy="50" rx="190" ry="145" fill="url(#hg4)" opacity="0.6" />
-    <ellipse cx="400" cy="305" rx="170" ry="125" fill="url(#hg5)" opacity="0.45" />
+    <ellipse cx="110" cy="190" rx="260" ry="135" fill="url(#hg1)" opacity="0.7" />
+    <ellipse cx="710" cy="40" rx="230" ry="125" fill="url(#hg2)" opacity="0.6" />
+    <ellipse cx="620" cy="200" rx="200" ry="110" fill="url(#hg3)" opacity="0.7" />
+    <ellipse cx="200" cy="35" rx="190" ry="105" fill="url(#hg4)" opacity="0.6" />
+    <ellipse cx="400" cy="205" rx="170" ry="95" fill="url(#hg5)" opacity="0.45" />
 
     <!-- Centered nickname & subtitle -->
-    <text x="400" y="146" text-anchor="middle" dominant-baseline="central" class="title">yardev</text>
-    <text x="400" y="214" text-anchor="middle" dominant-baseline="central" class="subtitle">JUST · IT'S · FUN</text>
+    <text x="400" y="96" text-anchor="middle" dominant-baseline="central" class="title">yardev</text>
+    <text x="400" y="154" text-anchor="middle" dominant-baseline="central" class="subtitle">JUST · IT'S · FUN</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="799" height="319" rx="19.5" stroke="rgba(255,255,255,0.08)" />
+  <rect x="0.5" y="0.5" width="799" height="219" rx="19.5" stroke="rgba(255,255,255,0.08)" />
 </svg>
