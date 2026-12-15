@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" fill="none">
+  <defs>
+    <clipPath id="card-clip">
+      <rect width="800" height="230" rx="20" />
+    </clipPath>
+
+    <radialGradient id="hg1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(108,195,130,0.55)" />
+      <stop offset="100%" stop-color="rgba(108,195,130,0)" />
+    </radialGradient>
+    <radialGradient id="hg2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(230,100,115,0.50)" />
+      <stop offset="100%" stop-color="rgba(230,100,115,0)" />
+    </radialGradient>
+    <radialGradient id="hg3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(195,155,255,0.35)" />
+      <stop offset="100%" stop-color="rgba(195,155,255,0)" />
+    </radialGradient>
+    <radialGradient id="hg4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(255,195,110,0.28)" />
+      <stop offset="100%" stop-color="rgba(255,195,110,0)" />
+    </radialGradient>
+    <radialGradient id="hg5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(80,160,220,0.30)" />
+      <stop offset="100%" stop-color="rgba(80,160,220,0)" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 64px;
+      font-weight: 700;
+      letter-spacing: -2.5px;
+      fill: #ffffff;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 5px;
+      fill: rgba(255,255,255,0.45);
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="800" height="230" fill="#08080d" />
+    <ellipse cx="110" cy="200" rx="250" ry="155" fill="url(#hg1)" opacity="0.7" />
+    <ellipse cx="710" cy="40" rx="230" ry="145" fill="url(#hg2)" opacity="0.6" />
+    <ellipse cx="620" cy="215" rx="200" ry="130" fill="url(#hg3)" opacity="0.7" />
+    <ellipse cx="200" cy="35" rx="190" ry="120" fill="url(#hg4)" opacity="0.6" />
+    <ellipse cx="400" cy="220" rx="170" ry="105" fill="url(#hg5)" opacity="0.45" />
+
+    <text x="400" y="98" text-anchor="middle" dominant-baseline="central" class="title">yardev</text>
+    <text x="400" y="160" text-anchor="middle" dominant-baseline="central" class="subtitle">JUST · IT'S · FUN</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="799" height="229" rx="19.5" stroke="rgba(255,255,255,0.08)" />
+</svg>
